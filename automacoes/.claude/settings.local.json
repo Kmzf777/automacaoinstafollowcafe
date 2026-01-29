@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(clawdbot onboard:*)",
+      "Bash(command:*)",
+      "Bash([ -s \"$HOME/.nvm/nvm.sh\" ])",
+      "Bash(curl:*)",
+      "Bash(bash)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\")",
+      "Bash([ -s \"$NVM_DIR/nvm.sh\" ])",
+      "Bash(. \"$NVM_DIR/nvm.sh\")",
+      "Bash(nvm install:*)",
+      "Bash(nvm use:*)",
+      "Bash(npm i -g clawdbot)",
+      "Bash(clawdbot --help:*)",
+      "Bash(clawdbot health:*)",
+      "Bash(clawdbot status:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)"
+    ]
+  }
+}

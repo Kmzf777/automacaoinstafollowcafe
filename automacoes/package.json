@@ -1,0 +1,36 @@
+{
+  "name": "instagram-sniper",
+  "version": "1.0.0",
+  "description": "Sistema de automação Instagram com reciprocidade orgânica",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test:session": "ts-node src/core/ig-session.ts",
+    "test:ingestion": "ts-node src/modules/ingestion/fetch-followers.ts",
+    "test:surveillance": "ts-node src/modules/surveillance/check-activity.ts",
+    "test:execution": "ts-node src/modules/engagement/message-sender.ts"
+  },
+  "dependencies": {
+    "instagram-private-api": "^1.45.3",
+    "openai": "^4.28.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "node-cron": "^3.0.3",
+    "date-fns": "^3.3.1",
+    "dotenv": "^16.4.1",
+    "zod": "^3.22.4",
+    "p-queue": "^8.0.1",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/lodash": "^4.14.202",
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
